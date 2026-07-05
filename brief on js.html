@@ -1,0 +1,105 @@
+<html>
+    <head>
+
+<title>My Game Profile</title>
+
+<style>
+
+body {
+
+font-family: Arial, sans-serif;
+
+background: aliceblue;
+
+text-align: center;
+
+padding: 30px;
+
+}
+
+h1 { color: navy; }
+
+button {
+
+background: navy;
+
+color: white;
+
+padding: 10px 25px;
+
+border: none;
+
+border-radius: 20px;
+
+cursor: pointer;
+
+}
+
+div {
+
+border: 1px solid navy;
+
+width: 280px;
+
+margin: 6px auto;
+
+padding: 8px 12px;
+
+text-align: left;
+
+border-radius: 6px;
+
+}
+
+</style>
+
+</head>
+<BODY> 
+    <h1>my game Profile</h1>
+    <button onclick="showprofile()">show Profile</button>
+
+    <div>name: <span id="name"></span></div>
+    <div>score: <span id="score"></span></div>
+    <div>top rank: <span id="record"></span></div>
+    <div>rank: <span id="rank"></span></div>
+
+    <div>bonus level: <span id="bonus"></span></div>
+    <div>team name: <span id="team"></span></div>
+
+
+    <script>
+        function showprofile(){
+            let name      ="mehul";
+            let myscore   =94.54;
+            let highscore =100;
+            let bonus     =null;
+            let team;
+            
+            let istopscore=myscore == highscore;
+
+            let rank;
+            if (myscore >= 90)
+            {
+                rank ="Gold";
+            }
+            else if (myscore >= 60)
+            {
+                rank ="silver";
+            }
+            else
+            {
+                rank ="bronze";
+            }
+
+
+
+            document.getElementById("name").innerHTML   =name;
+            document.getElementById("score").innerHTML = myscore + " out of " + highScore;
+            document.getElementById("record").innerHTML = istopscore;
+            document.getElementById("rank").innerHTML = rank;
+            document.getElementById("bonus").innerHTML = bonus;
+            document.getElementById("team").innerHTML = team;
+        }
+    </script>
+</BODY>
+</html>
